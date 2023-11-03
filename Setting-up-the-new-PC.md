@@ -5,4 +5,7 @@ One problem I have is remembering where I got stuff.  It always used to be the v
 # Code Editor with Git support built in.
 ## MacOs
 I have just installed SlickEdit and VS Code from their respective websites
-It turns out you will need to install the command line tools for Git. To do this I need Homebrew.
+It turns out you will need to install the command line tools for Git. 
+To do this I need Homebrew OR MacPorts. ( I accidentally did both - yay it'll be all messed up now)
+Homebrew website gives a curl link.
+MacPorts website downloads an installer. Then you need to run a command line in a new terminal that has the path to the newly installed MacPorts.
