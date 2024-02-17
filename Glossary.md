@@ -3,6 +3,7 @@
 ## Contents
 
 - [Why A Glossary](#why-a-glossary)
+  - [A ChatGPT to help build this glossary.](#a-chatgpt-to-help-build-this-glossary)
 - [A-R](#a-r)
 - [S-Z](#s-z)
 - [Non-alphabetic](#non-alphabetic)
@@ -30,7 +31,8 @@ As mentioned, some terms are overloaded in the wider world, and so a web search 
 Good documentation will define terms used when first used.
 For a domain expert, these definitions are unnecessary; for a novice, they are essential.
 
-
+In the case of this glossary it is a companion to my [blog](https://glorifiedplumbing.blog).
+As such, it is aimed at software engineers and hobbyists who are entering the world of embedded programming.
 
 ### A ChatGPT to help build this glossary.
 
@@ -45,6 +47,16 @@ The hardest part is to insert it in the glossary page alphabetically.
 
 [Alex's Glossary Generator](https://chat.openai.com/g/g-KZrdSuNcc-glossary-generator)
 
+You may ask, "If you have an AI to create a glossary, why keep a glossary?"
+The answer is simple.
+This is still 2024, Chatbots are efficient and relatively accurate.
+ChatGPT's training data is two years old, the term may be newer.
+Chatbots sometimes create fiction, not fact.
+These errors are known as `hallucinations`.
+In most cases, I can spot these and correct them.
+I have already rejected definitions that were in the wrong subject domain, or had bad URLs and citations.
+And now I have added `hallucination` to this glossary.
+
 # A-R
 
 ## Arduino
@@ -54,6 +66,9 @@ The hardest part is to insert it in the glossary page alphabetically.
 *Origin:* Italian, named after a bar in Ivrea, Italy, where the founders of the Arduino project used to meet.
 
 Arduino refers to an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. Users can tell their board what to do by sending a set of instructions to the microcontroller on the board through the Arduino programming language (based on Wiring) and the Arduino Development Environment (based on Processing). Arduino was designed to be accessible to beginners and flexible enough for advanced users, ideal for rapid prototyping and educational projects.
+
+*Links:*
+[Arduino Official Website](https://arduino.cc/)
 
 ## Directory
 
@@ -66,6 +81,14 @@ See [`Folder`](#folder).
 **Domain:** Computer Science.
 
 A `folder`, also known as a directory in file systems, is a virtual container within a computer's storage system used to organize files and other folders. It enables users and programs to manage and structure data efficiently, allowing for hierarchical storage paths that reflect organizational logic or project structure. Folders can contain files, other folders, or a combination of both, and they are accessible through file system paths which denote their location on the storage medium.
+
+## Hallucination
+
+**Domain:** Artificial Intelligence
+
+A phenomenon in AI, particularly in natural language processing and generation, where a model generates false or misleading information that does not align with the input data or expected output. 
+It often occurs in complex language models like GPT (Generative Pre-trained Transformer) during tasks such as text generation, summarization, or translation. 
+AI hallucinations raise challenges for reliability and accuracy, necessitating strategies for mitigation in critical applications.
 
 ## IDE
 
