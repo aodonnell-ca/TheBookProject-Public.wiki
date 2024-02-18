@@ -4,7 +4,7 @@ During a sabbatical (Nov 23 - Feb 24), I focused on writing a book to capture so
 
 # Quick links
 
-- [The writing process](/All-about-writing.md)
+- [The writing process](#my-writing-experience)
 - Book content
 	- [Debugging general info]()
 	- [Debugging serial protocols]()
