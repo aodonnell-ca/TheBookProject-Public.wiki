@@ -3,9 +3,10 @@
 ## Contents
 
 - [Why A Glossary](#why-a-glossary)
+
   - [A ChatGPT to help build this glossary.](#a-chatgpt-to-help-build-this-glossary)
-- [A-R](#a-r)
-- [S-Z](#s-z)
+- [Alphabetic](#a)
+
 - [Non-alphabetic](#non-alphabetic)
 
 ## Why A Glossary
@@ -57,8 +58,7 @@ In most cases, I can spot these and correct them.
 I have already rejected definitions that were in the wrong subject domain, or had bad URLs and citations.
 And now I have added `hallucination` to this glossary.
 
-# A-R
-
+# A
 
 ## Analog Oscilloscope
 
@@ -79,11 +79,15 @@ Arduino refers to an open-source electronics platform based on easy-to-use hardw
 *Links:*
 [Arduino Official Website](https://arduino.cc/)
 
+# B
+
 ## Brick/Bricking
 
 **Domain:** Electronics/Software Engineering
 
 To `brick` or `bricking` a device refers to the process or event that renders an electronic device completely unusable, often due to a failed software or firmware update. When a device is bricked, it typically cannot function at all and may not even start up, effectively turning it into a "brick." This can happen through improper flashing of firmware, corrupt software updates, or hardware failures. The term emphasizes the severity of the damage, indicating that the device is as useful as a brick. Some bricked devices can be recovered through advanced troubleshooting techniques, but others may be permanently damaged.
+
+# C
 
 ## CPU
 
@@ -94,6 +98,8 @@ To `brick` or `bricking` a device refers to the process or event that renders an
 CPU stands for Central Processing Unit. It is the primary component of a computer that performs most of the processing inside a computer. Acting as the "brain" of the computer, it executes instructions from programs and operating systems, performing arithmetic, logic, control, and input/output (I/O) operations specified by the instructions. The CPU's performance is influenced by its clock speed, core count, and architecture. It interacts with other components such as memory, storage, and peripherals to execute tasks and processes, making it crucial for the overall operation of the computer system.
 
 _See also: [MPU](#mpu)_
+
+# D
 
 ## Debugger
 
@@ -128,6 +134,9 @@ _See also: [Oscilloscope](#oscilloscope)_
 A Digital Storage Oscilloscope (DSO) captures and stores digital representations of waveforms, allowing for advanced analysis and prolonged viewing. DSOs are characterized by their ability to store and analyze data in digital format, making it easier to capture transient signals and perform precise measurements. Ideal for applications requiring detailed waveform analysis over time.
 
 _See also: [Oscilloscope](#oscilloscope)_
+
+# E
+
 ## EPROM
 
 **Domain:** Electronics
@@ -158,6 +167,8 @@ While closely related to [firmware](#firmware), embedded software differs in sco
 
 An Embedded System is a specialized computing system designed to perform dedicated functions or tasks within a larger system, often with real-time computing constraints. It is embedded as part of a complete device including hardware and mechanical parts. Unlike general-purpose computers, such as PCs, embedded systems are optimized for specific applications and thus, can be simpler, more power-efficient, and more cost-effective. They are ubiquitous in modern life, found in various devices like household appliances, automobiles, medical devices, and industrial machines.
 
+# F
+
 ## Firmware
 
 **Domain:** Computing / Electronics
@@ -182,11 +193,15 @@ To `flash` in the context of memory writing refers to the process of updating or
 
 A `folder`, also known as a directory in file systems, is a virtual container within a computer's storage system used to organize files and other folders. It enables users and programs to manage and structure data efficiently, allowing for hierarchical storage paths that reflect organizational logic or project structure. Folders can contain files, other folders, or a combination of both, and they are accessible through file system paths which denote their location on the storage medium.
 
+# G
+
 ## GPIO
 
 **Domain:** Electronics / Computing
 
 A General-Purpose Input/Output (GPIO) is a generic pin on an integrated circuit whose behavior (including whether it is an input or output pin) can be controlled (programmed) by the user at runtime. GPIOs are widely used in microcontrollers, microprocessors, and other electronic devices to interact with other hardware. They can be used for a wide range of purposes, including reading digital inputs (e.g., whether a button is pressed), driving LEDs, and communicating with other devices through more complex protocols implemented in software.
+
+# H
 
 ## Hallucination
 
@@ -203,6 +218,8 @@ AI hallucinations raise challenges for reliability and accuracy, necessitating s
 A Handheld Oscilloscope offers portability and convenience for field testing and diagnostics. These battery-operated devices combine the functionality of oscilloscopes with the mobility needed for on-site troubleshooting in various environments, from industrial settings to remote locations.
 
 _See also: [Oscilloscope](#oscilloscope)_
+
+# I
 
 ## I2C (Inter-Integrated Circuit)
 
@@ -231,6 +248,10 @@ ICE stands for In-Circuit Emulator. It is a powerful development and debugging t
 
 An Integrated Development Environment (IDE) is a software application that provides comprehensive facilities to computer programmers for software development. An IDE typically includes a source code editor, build automation tools, and a debugger. Some IDEs also contain a compiler, interpreter, or both, and advanced features like code suggestions, version control integration, and various extensions to simplify the development process. IDEs are designed to maximize programmer productivity by providing tight-knit components with a user-friendly interface. Popular examples include Visual Studio Code, IntelliJ IDEA, and Eclipse.
 
+# J-K
+
+# L
+
 ## Library
 
 **Domain:** Software Engineering.
@@ -242,6 +263,8 @@ A `library` in software development is a collection of precompiled routines, fun
 **Domain:** Electronics / Digital Debugging
 
 A Logic Analyzer (LA) is an electronic instrument used to capture and display digital signals from digital circuits. It is primarily used for observing the relationship between digital signals and troubleshooting complex digital systems. Logic analyzers can capture data from multiple channels simultaneously at high speed, allowing engineers to analyze the timing, protocol, and logic states of a digital system's operation. This tool is indispensable in the design, testing, and debugging of electronic systems, helping engineers to verify and optimize their designs or diagnose problems.
+
+# M
 
 ## MCU
 
@@ -284,6 +307,11 @@ A `mono-repo` refers to a version control strategy where the codebases for multi
 `MPU` stands for Microprocessor Unit. It is the central component of a computer system that executes arithmetic and logic operations that make up computer programs. Unlike Microcontroller Units ([MCUs](#mcu)), MPUs typically do not include internal memory and input/output interfaces on the chip. They rely on external connections for these functions, making them more flexible but also requiring more external components for operation. MPUs are used in complex computing environments, such as personal computers, servers, and networking equipment, where higher processing power and customization of peripheral components are required.
 
 _See also: [CPU](#cpu)_
+
+# N
+
+# O
+
 ## Oscilloscope
 
 **Domain:** Electronics / Test and Measurement
@@ -297,6 +325,8 @@ An Oscilloscope is an electronic test instrument that graphically displays varyi
 - [Handheld Oscilloscope](#handheld-oscilloscope)
 - [Mixed Signal Oscilloscope (MSO)](#mixed-signal-oscilloscope-mso)
 - [PC-Based Oscilloscope](#pc-based-oscilloscope)
+
+# P
 
 ## PC-Based Oscilloscope
 
@@ -315,13 +345,18 @@ PlatformIO is an open-source ecosystem for IoT development that integrates with 
 *Links:*
 [PlatformIO Official Website](https://platformio.org/)
 
+# Q
+
+# R
+
 ## Repo
 
 **Domain:** Software Engineering.
 
 A `repo` or repository in the context of version control, is a central file storage location where developers can store, track, and share code changes. It serves as the backbone for version control systems like `Git`, facilitating collaboration among developers by allowing them to branch off, commit changes, and merge code. Repositories can be hosted on platforms such as `GitHub`, `GitLab`, and `Bitbucket`, providing tools for issue tracking, pull requests, and code review to enhance project management and quality.
 
-# S-Z
+# S
+
 ## Sketch
 
 *Domain:* Embedded Systems, specifically related to Arduino development.
@@ -342,6 +377,8 @@ Sketches are programs written using the Arduino IDE, designed to be uploaded to 
 **Domain:** Wireless Communications.
 
 `Sub-1GHz` refers to radio frequencies below 1 gigahertz (GHz) in the electromagnetic spectrum, commonly utilized in wireless communication technologies. This frequency range is prized for its ability to provide longer range and better penetration through obstacles like walls and foliage compared to higher frequency bands. It is widely used in applications such as home automation, smart metering, and long-range sensor networks, where power efficiency and wide coverage are crucial. Technologies operating in the Sub-1GHz band include but are not limited to LoRa, Zigbee, and certain forms of Wi-Fi and Bluetooth that are designed for low power and long range.
+
+# T-Z
 
 # Non-Alphabetic
 
