@@ -308,7 +308,31 @@ A `mono-repo` refers to a version control strategy where the codebases for multi
 
 _See also: [CPU](#cpu)_
 
+## MUX (Multiplexer)
+
+**Domain:** Electronics
+
+**Pronunciation:** /mʌks/
+
+A `multiplexer` (MUX) is an electronic device that selects one of several analog or digital input signals and forwards the selected input to a single output line. This device is used in applications where it is necessary to perform data selection, channel routing, and bandwidth conservation by combining multiple signals over one data line or medium. The selection of the input is controlled by additional inputs called select lines. MUXes are essential components in digital and communication systems, allowing for more efficient use of resources by sharing a single device or resource among multiple input sources.
+
 # N
+
+## NVMEM (Non-Volatile Memory)
+
+**Domain:** Computing / Electronics
+
+**Pronunciation:** "En-Vee-Mem"
+
+A `Non-Volatile Memory` (NVMEM) is a type of memory that retains its data even when power is turned off, in contrast to volatile memory like RAM, which requires power to maintain the stored information. NVMEM is used for long-term persistent storage. Examples include flash memory, EEPROM (Electrically Erasable Programmable Read-Only Memory), and NVRAM (Non-Volatile Random-Access Memory). It is essential in applications ranging from simple settings storage in electronic devices to the main storage for operating systems in computers and smartphones.
+
+## NVRAM (Non-Volatile Random-Access Memory)
+
+**Domain:** Computing / Electronics
+
+**Pronunciation:** "En-Vee-Ram"
+
+`Non-Volatile Random-Access Memory` (NVRAM) is a type of memory that retains its data after the system's power is turned off, combining the speed of RAM with the persistence of non-volatile memory. It finds applications in storing configuration settings and certain types of data that must be preserved across reboots and power losses. Two common methods to maintain data in NVRAM are through battery backup, where a small battery keeps the memory powered during system off states, and supercapacitors, which can provide enough power to maintain the data for a limited time during power loss or when the system is turned off. NVRAM is crucial for devices that require immediate access to certain data upon power up, without the latency of reloading from slower, non-volatile storage media.
 
 # O
 
